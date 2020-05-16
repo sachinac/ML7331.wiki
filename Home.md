@@ -8,7 +8,7 @@ Welcome to the ML7331 wiki!
 
 <tr>
 <th>Date </th>
-<th>Time </th>
+<th colspan="2">Time </th>
 <th>Purpose </th>
 <th>Attendence </th>
 </tr>
