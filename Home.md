@@ -1,7 +1,9 @@
 Welcome to the ML7331 wiki!
 
-Machine Learning Status
+<h2>This is Time line for Machine Learning-I course<h2>
 
+
+ 
 <table>
 
 <tr>
