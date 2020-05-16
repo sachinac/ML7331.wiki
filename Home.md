@@ -9,8 +9,8 @@ Welcome to the ML7331 wiki!
 <tr>
 <th>Date </th>
 <th colspan="2">Time </th>
-<th>Purpose </th>
-<th>Attendence </th>
+<th colspan="2">Purpose </th>
+<th colspan="2">Attendence </th>
 </tr>
 <tr> <td> Wed 05/13/2020 </td>
 <td>10:30pm to 2:30am</td> 
