@@ -14,7 +14,7 @@ Welcome to the ML7331 wiki!
 </tr>
 <tr> <td> Wed 05/13/2020 </td>
 <td>10:30pm to 2:30am</td> 
-<td> <div>Explore Datasets for Lab1.Shortlisted few datasets will start working on weekend. </div></td>  
+<td> <div>Explore Datasets for Lab1. </div> <div>Shortlisted few datasets will start working on weekend. </div></td>  
 <td>Sachin Chavan,Edgar</td> 
 </tr>
 
