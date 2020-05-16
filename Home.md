@@ -1,0 +1,18 @@
+Welcome to the ML7331 wiki!
+
+Machine Learning Status
+
+<table>
+
+<tr>
+<th>Date </th>
+<th>Time </th>
+<th>Purpose </th>
+<th>Attendence </th>
+</tr>
+<tr> <td> Wed 05/13/2020 </td>
+<td>10:30pm to 2:30am</td> 
+<td> <div>Explore Datasets for Lab1 </div></td>  
+<td>Sachin Chavan,Edgar</td> 
+</tr>
+
