@@ -1,6 +1,6 @@
 Welcome to the ML7331 wiki!
 
-<h2>This is Time line for Machine Learning-I course<h2>
+<h2>This is Timeline for Machine Learning-I course<h2>
 
 
  
