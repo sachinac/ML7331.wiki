@@ -16,5 +16,9 @@ Welcome to the ML7331 wiki!
 <td colspan="2">10:30pm to 2:30am</td> 
 <td colspan="2"> <div>Explore Datasets for Lab1.Shortlisted few datasets and will start working on weekend. </div></td>  
 <td colspan="2">Sachin Chavan,Edgar</td> 
+<tr> <td> Saturday 05/16/2020 </td>
+<td colspan="2">8:30pm to 9:30pm</td> 
+<td colspan="2"> <div>Work allocation </div></td>  
+<td colspan="2">Sachin,Edgar,Dustin,Ikenna</td> 
 </tr>
 
