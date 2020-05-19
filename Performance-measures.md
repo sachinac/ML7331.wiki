@@ -10,5 +10,5 @@ True Negative/Total
 
 True Postive/Total Positive
 
-<b>Specificity </b>
+<b>Specificity </b><br>
 True Nagative/Total Negative
