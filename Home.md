@@ -20,6 +20,13 @@ Welcome to the ML7331 wiki!
 <td colspan="2">8:30pm to 9:30pm</td> 
 <td colspan="2"> <div>Work allocation </div></td>  
 <td colspan="2">Sachin,Edgar,Dustin,Ikenna</td> 
+
+<tr> <td> Thursday 05/21/2020 </td>
+<td colspan="2">10:30pm to 11:00pm</td> 
+<td colspan="2"> <div>To discuss plan,progress and obstacles</div></td>  
+<td colspan="2">Sachin,Edgar,Dustin,Ikenna</td> 
+
+
 <tr> <td> Sunday 05/24/2020 </td>
 <td colspan="2">8:30pm to 11:45pm</td> 
 <td colspan="2"> <div>Lab-1 Final Review </div></td>  
