@@ -31,5 +31,11 @@ Welcome to the ML7331 wiki!
 <td colspan="2">8:30pm to 11:45pm</td> 
 <td colspan="2"> <div>Lab-1 Final Review was done and delivered on time. </div></td>  
 <td colspan="2">Sachin,Edgar,Dustin</td> 
+
+
+<tr> <td> Sunday 05/28/2020 </td>
+<td colspan="2">10:30pm to 11:30pm</td> 
+<td colspan="2"> <div>Live Assignment -1  </div></td>  
+<td colspan="2">Sachin,Ikenna,Dustin</td> 
 </tr>
 
