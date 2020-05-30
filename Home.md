@@ -35,7 +35,7 @@ Welcome to the ML7331 wiki!
 
 <tr> <td> Thursday 05/28/2020 </td>
 <td colspan="2">10:30pm to 11:30pm</td> 
-<td colspan="2"> <div>Live Assignment -1  </div></td>  
+<td colspan="2"> <div>Live Assignment -1 <br> Linear and Logistic regression  </div></td>  
 <td colspan="2">Sachin,Ikenna,Dustin</td> 
 </tr>
 
