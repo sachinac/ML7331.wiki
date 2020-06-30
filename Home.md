@@ -39,3 +39,8 @@ Welcome to the ML7331 wiki!
 <td colspan="2">Sachin,Ikenna,Dustin</td> 
 </tr>
 
+<tr> <td> Monday 06/30/2020 </td>
+<td colspan="2">8:30pm to 10:30pm</td> 
+<td colspan="2"> <div> Lab 2 <br> Discuss plan to split work  </div></td>  
+<td colspan="2">Sachin,Ikenna,Dustin,Edgar</td> 
+</tr>
